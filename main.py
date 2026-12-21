@@ -17,9 +17,9 @@ scrambling), and lands on three sensory words in the last clause.
 import os
 
 SENTENCE = (
-    "Off the heat, whisk the seasoning packet with an egg yolk, "
-    "a spoonful of Kewpie and hot noodle water, then toss until "
-    "every strand is glossy, silky and tonkotsu-rich."
+    "Fry sliced garlic in sesame oil for two minutes until deep mahogany, "
+    "pour the sizzling mayu over the noodles, and watch Dad steal the "
+    "bowl he dismissed as just instant."
 )
 
 
