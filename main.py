@@ -17,9 +17,9 @@ scrambling), and lands on three sensory words in the last clause.
 import os
 
 SENTENCE = (
-    "Cook two tomatoes down with ketchup and garlic for five minutes "
-    "until jammy, toss with the noodles and soft scrambled egg, and "
-    "serve Mum her childhood bowl."
+    "Broil sweet corn, Kewpie and mozzarella over the spicy noodles "
+    "for three minutes until bubbling and spotted brown, and watch "
+    "the family scrape the skillet clean."
 )
 
 
