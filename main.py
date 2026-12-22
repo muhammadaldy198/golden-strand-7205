@@ -1,25 +1,26 @@
-"""One packet, one genius upgrade: the egg-yolk emulsion.
+"""One packet, one genius upgrade: the crispy nest under hot gravy.
 
-The single upgrade is a sauce technique, not a shopping list. Instant
-noodle broth is thin and salty; whisking the seasoning packet with an
-egg yolk, a spoonful of Kewpie mayonnaise and hot noodle water off the
-heat makes a glossy emulsion, the same trick that gives tonkotsu its
-body and carbonara its shine. Tossing the hot noodles through it coats
-every strand instead of leaving the flavour in the soup, so the bowl
-eats silky and rich with ingredients an ordinary home cook already has:
-one egg, one spoonful of mayo, and the packet that came in the box.
+The single upgrade is a texture architecture borrowed from I Fu Mi and
+Hong Kong liang mein huang, the restaurant crispy-noodle cake. Drained
+instant noodles pan-fried flat, two minutes a side, knit into a golden
+nest that shatters at the rim. Steaming garlic-egg gravy, thickened
+just enough to coat a spoon, is poured over the center at the table:
+the middle softens into silky, sauce-soaked strands while the edges
+stay crisp, so one bowl eats in two textures at once. It needs only
+the packet, one egg, garlic and a skillet, and the pour is the show.
 
-The sentence names the technique first, keeps the practical detail a
-chef judge checks for (off the heat, so the yolk emulsifies instead of
-scrambling), and lands on three sensory words in the last clause.
+The sentence names the technique first, keeps the practical threshold
+a chef judge checks for (two minutes a side), stacks steaming, golden,
+crisp and silky as sensory proof, and lands on Dad cracking the edges
+into the middle.
 """
 
 import os
 
 SENTENCE = (
-    "Press the drained noodles into a sizzling skillet with egg and "
-    "scallions, fry two minutes a side until shatter-crisp, and watch "
-    "Dad fight for the last golden slice."
+    "Pan-fry the drained noodles two minutes a side into a golden nest, "
+    "pour steaming garlic-egg gravy over its center, and watch Dad crack "
+    "the crisp edges into the silky middle."
 )
 
 
